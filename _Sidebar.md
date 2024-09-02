@@ -1,3 +1,5 @@
+
+[Home](https://github.com/OU-Weather-and-Climate-Club/GGR-Data-Visualisation-Challenge/wiki)
 1. [Protect and restore peatlands](https://github.com/OU-Weather-and-Climate-Club/GGR-Data-Visualisation-Challenge/wiki/protect%E2%80%90restore%E2%80%90peatlands)
 2. [Use machines to capture CO₂ from the air](https://github.com/OU-Weather-and-Climate-Club/GGR-Data-Visualisation-Challenge/wiki/CO%E2%82%82%E2%80%90air%E2%80%90capture)
 3. [Harness the power of the ocean](https://github.com/OU-Weather-and-Climate-Club/GGR-Data-Visualisation-Challenge/wiki/power%E2%80%90of%E2%80%90ocean)
