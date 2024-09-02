@@ -7,5 +7,5 @@
 5. [Make biochar and use it in agriculture]()
 6. [Use wood in construction]()
 7. [Crush basalt from quarries and add it to soil]()
-8. [Change agricultural practices to improve soils]()
+8. [Change agricultural practices to improve soils](https://github.com/OU-Weather-and-Climate-Club/GGR-Data-Visualisation-Challenge/wiki/improving%E2%80%90soil%E2%80%90practices)
 9. [Grow crops for energy and store the CO₂](https://github.com/OU-Weather-and-Climate-Club/GGR-Data-Visualisation-Challenge/wiki/crops%E2%80%90for%E2%80%90energy)
