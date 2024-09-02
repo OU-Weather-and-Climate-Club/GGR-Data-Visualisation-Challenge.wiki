@@ -1,0 +1,11 @@
+## Resources and Datasets to get started:
+
+1. [Protect and restore peatlands]()
+2. [Use machines to capture CO₂ from the air]()
+3. [Harness the power of the ocean]()
+4. [Create and manage woodlands]()
+5. [Make biochar and use it in agriculture]()
+6. [Use wood in construction]()
+7. [Crush basalt from quarries and add it to soil]()
+8. [Change agricultural practices to improve soils]()
+9. [Grow crops for energy and store the CO₂]()
