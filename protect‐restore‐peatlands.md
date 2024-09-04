@@ -27,9 +27,16 @@ https://www.ons.gov.uk/economy/environmentalaccounts/bulletins/uknaturalcapitalf
 
 https://www.iucn-uk-peatlandprogramme.org/
 
-The IUCN UK webisite is a hub of information and resources, including [Videos, VR & Images](https://www.iucn-uk-peatlandprogramme.org/resources/videos-vr-images)
+The IUCN UK has a hub of information & resources, including [Videos, VR & Images](https://www.iucn-uk-peatlandprogramme.org/resources/videos-vr-images)
 
 ***
+
+### Peatland Learning Module
+
+https://www.see.leeds.ac.uk/peatland-modules/?type=learning
+
+***
+
 ### Scrollytelling storymaps
 
 - Peatland Monitoring from Space:
