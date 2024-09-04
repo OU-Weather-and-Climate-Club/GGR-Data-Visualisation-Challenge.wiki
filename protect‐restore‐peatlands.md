@@ -31,12 +31,6 @@ The IUCN UK has a hub of information & resources, including [Videos, VR & Images
 
 ***
 
-### Peatland Learning Module
-
-https://www.see.leeds.ac.uk/peatland-modules/?type=learning
-
-***
-
 ### Scrollytelling storymaps
 
 - Peatland Monitoring from Space:
