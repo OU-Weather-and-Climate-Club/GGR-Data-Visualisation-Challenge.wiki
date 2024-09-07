@@ -1,3 +1,21 @@
 ## Harness the power of the ocean
 
+https://www.imperial.ac.uk/Stories/9-ways-to-remove-carbon-dioxide-from-the-air-3/
+
+***
+
+### Key marine C02 removal technologies explained in less than 5 minutes 👇 
+
+https://youtu.be/BOjrS9ti6B0?si=qzrUZb9mF5xGLDly
+
+***
+### Recording of CO2RE panel discussion on *The Role of Marine Carbon Dioxide Removal (CDR) in UK Net Zero* 
+Royal Society | November 2023
+
+https://youtu.be/Sw51M2Ra3fQ?si=OVdXxlR0qYqwHjag
+
+*The ocean is a huge carbon sink. It naturally stores a great deal of carbon through chemical processes, which is sometimes called “blue carbon”. A range of methods are proposed to increase Carbon Dioxide Removal in the ocean – including restoring coastal ecosystems such as mangroves and salt marshes; adding additional nutrients to the upper layers of the ocean to encourage the growth of photosynthesising plants; and making seawater less acidic by adding minerals such as magnesium and calcium.*
+
+*While marine-based CDR presents opportunities to store vast quantities of carbon, risks are still relatively unknown and it currently lacks profile in net zero strategies compared to land-based methods. This discussion brought together a panel of experts to explore what needs to be done to better understand the proposed methods, the risks and opportunities of marine CDR, as well as public perceptions and governance aspects.*
+
 ***
