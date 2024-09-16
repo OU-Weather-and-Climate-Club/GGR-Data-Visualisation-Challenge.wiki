@@ -15,7 +15,7 @@ Demonstrator Project: **NetZeroPlus** 👉 https://netzeroplus.ac.uk/project/add
 
 *An explainer video to introduce some of the research our team are undertaking and how this can be used to support tree planting decisions for net zero 2050 commitments.*
 
-- ADD-TREES article link to AI method used: https://www.tandfonline.com/doi/full/10.1080/00401706.2022.2124311#abstract 👇 
+- ADD-TREES article link to AI method used: 
 
 Ming, D., Williamson, D., & Guillas, S. (2022). Deep Gaussian Process Emulation using Stochastic Imputation. Technometrics, 65(2), 150–161. https://doi.org/10.1080/00401706.2022.2124311
 
