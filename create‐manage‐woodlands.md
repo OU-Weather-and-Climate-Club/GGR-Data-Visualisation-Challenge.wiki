@@ -47,4 +47,4 @@ Ming, D., Williamson, D., & Guillas, S. (2022). Deep Gaussian Process Emulation 
 
 - *RSPB: Nature must be at the heart of woodland expansion* https://storymaps.arcgis.com/stories/1ea3da7bc65847ddb087bb17121c2a91
 
-- National Resources Wales: Woodland Planting https://storymaps.arcgis.com/stories/0ae1b7b76e8341eb9acfc02699bfd9b6
+- *National Resources Wales: Woodland Planting* https://storymaps.arcgis.com/stories/0ae1b7b76e8341eb9acfc02699bfd9b6
