@@ -2,7 +2,7 @@
 
 https://www.imperial.ac.uk/Stories/9-ways-to-remove-carbon-dioxide-from-the-air-4/
 
-GGR Demonstrator Project: **NetZeroPlus** 👉 https://netzeroplus.ac.uk/project/add-trees/
+Demonstrator Project: **NetZeroPlus** 👉 https://netzeroplus.ac.uk/project/add-trees/
 
 - *ADD-TREES is a pioneering Artificial Intelligence (AI) research project providing innovative technologies that will aid crucial decisions about land use change.*
 
