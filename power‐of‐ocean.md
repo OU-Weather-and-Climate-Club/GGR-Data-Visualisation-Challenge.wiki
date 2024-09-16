@@ -20,7 +20,7 @@ https://youtu.be/Sw51M2Ra3fQ?si=OVdXxlR0qYqwHjag
 
 ***
 
-- **Open Source Dataset: Mosaic** https://mosaic.ethz.ch/
+**Open Source Dataset: Mosaic** https://mosaic.ethz.ch/
 
 *MOSAIC, the **Modern Ocean Sediment Archive and Inventory of Carbon**, is a curated and harmonized database of marine sediment data, centered in carbon (organic and inorganic carbon), its isotopic composition (δ13C and Δ14C), organic matter compounds (e.g., total nitrogen, lignin phenols, fatty acids, and alkanes), and sedimentological properties (e.g., grain size fractions and mineral surface area).*
 
