@@ -24,3 +24,19 @@ Ming, D., Williamson, D., & Guillas, S. (2022). Deep Gaussian Process Emulation 
 
 
 ***
+
+** Woodland Carbon Code Statistics**: https://www.woodlandcarboncode.org.uk/about/wcc-statistics-2024
+
+*Backed by government, the forest industry and carbon market experts, the Woodland Carbon Code generates high integrity, independently verified carbon units right here in the UK.*
+
+*It is internationally recognised for high standards of sustainable forest and carbon management and endorsed by ICROA, the umbrella body for carbon reduction and offset providers in the voluntary market.*
+
+*The code is delivered by Scottish Forestry on behalf of the Forestry Commission, Welsh Government and the Northern Ireland Forest Service.*
+
+***
+
+**Forest Research**: https://www.forestresearch.gov.uk/tools-and-resources/statistics/forestry-statistics/forestry-statistics-2023/ 👇 
+
+*The latest National Statistics on forestry produced by the Forest Research were released on 28 September 2023 according to the arrangements approved by the UK Statistics Authority.*
+
+*Detailed statistics are published in the online publication Forestry Statistics 2023, with an extract in Forestry Facts & Figures 2023. They include UK statistics on woodland area, planting, timber, trade, carbon, environment, social, employment and finance & prices as well as some statistics on international forestry. Where possible, figures are also provided for England, Wales, Scotland and Northern Ireland.*
