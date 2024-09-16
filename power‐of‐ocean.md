@@ -19,3 +19,9 @@ https://youtu.be/Sw51M2Ra3fQ?si=OVdXxlR0qYqwHjag
 *While marine-based CDR presents opportunities to store vast quantities of carbon, risks are still relatively unknown and it currently lacks profile in net zero strategies compared to land-based methods. This discussion brought together a panel of experts to explore what needs to be done to better understand the proposed methods, the risks and opportunities of marine CDR, as well as public perceptions and governance aspects.*
 
 ***
+
+- Open Source Dataset: **Mosaic** https://mosaic.ethz.ch/
+
+*MOSAIC, the **Modern Ocean Sediment Archive and Inventory of Carbon**, is a curated and harmonized database of marine sediment data, centered in carbon (organic and inorganic carbon), its isotopic composition (δ13C and Δ14C), organic matter compounds (e.g., total nitrogen, lignin phenols, fatty acids, and alkanes), and sedimentological properties (e.g., grain size fractions and mineral surface area).*
+
+*We aim to bring together sedimentological and biogeochemical data of marine sediment in one unique database, which will facilitate our understanding of the role of marine environments in the global carbon cycle.*
