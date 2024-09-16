@@ -25,7 +25,7 @@ Ming, D., Williamson, D., & Guillas, S. (2022). Deep Gaussian Process Emulation 
 
 ***
 
-** Woodland Carbon Code Statistics** : https://www.woodlandcarboncode.org.uk/about/wcc-statistics-2024
+**Woodland Carbon Code Statistics** : https://www.woodlandcarboncode.org.uk/about/wcc-statistics-2024
 
 *Backed by government, the forest industry and carbon market experts, the Woodland Carbon Code generates high integrity, independently verified carbon units right here in the UK.*
 
