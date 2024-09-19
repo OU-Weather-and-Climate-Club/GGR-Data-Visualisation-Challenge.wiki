@@ -20,7 +20,7 @@ https://youtu.be/Sw51M2Ra3fQ?si=OVdXxlR0qYqwHjag
 
 ***
 
-** The UK's blue carbon inventory: Assessment of Marine Carbon Storage and Sequestration Potential in UK Seas (Including Within Marine Protected Areas)**
+**The UK's blue carbon inventory: Assessment of Marine Carbon Storage and Sequestration Potential in UK Seas (Including Within Marine Protected Areas)**
 
 A 2024 scientific report funded by WWF, The Wildlife Trusts and RSPB 👉 https://www.wildlifetrusts.org/sites/default/files/2024-09/UK%20assessment%20-%20scientific%20report.pdf
 
