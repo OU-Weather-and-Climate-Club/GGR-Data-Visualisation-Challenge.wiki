@@ -1,10 +1,11 @@
 # Part 1: Creating a Data Visualization
 
-#### 1. **Choose a GGR Area**: You can choose from one of the 9 ways to remove CO₂ from the air. There is a wiki page on each topic to help you make your choice.
+#### 1. **Choose a GGR Area**
 
+  You can choose from one of the 9 ways to remove CO₂ from the air. There is a wiki page on each topic to help you make your choice.
 - For this example, we will choose topic 4: Create and manage woodlands
 
-#### 2. **Collect and form relevant datasets**:
+#### 2. **Collect and form relevant datasets**
 - Gather relevant data for your chosen area. For woodlands, you might look for data on forest cover, carbon sequestration rates, deforestation rates, and reforestation efforts.
 
 #### 3. **Choose a tool or library for creating your visualization**
