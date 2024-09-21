@@ -3,7 +3,7 @@
 #### 1. **Choose a GGR Area**
 
   You can choose from one of the 9 ways to remove CO₂ from the air. There is a wiki page on each topic to help you make your choice.
-- For this example, we will choose topic 4: Create and manage woodlands
+- For this example, we will choose topic 4, *Create and manage woodlands*.
 
 #### 2. **Collect and form relevant datasets**
 - Gather relevant data for your chosen area. For woodlands, you might look for data on forest cover, carbon sequestration rates, deforestation rates, and reforestation efforts.
@@ -18,8 +18,8 @@
 #### 4. **Design the Visualization** 
 
   Decide on the type of visualization that best represents your data. For example, you might use:
-- line charts to show changes in forest cover over time
-- bar chart to compare carbon sequestration rates of different tree species
+- Line charts to show changes in forest cover over time
+- Bar chart to compare carbon sequestration rates of different tree species
 - A map to visualize deforestation and reforestation areas
 
 #### 5. **Implementing the Visualization** 
