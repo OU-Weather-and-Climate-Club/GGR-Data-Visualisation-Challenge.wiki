@@ -1,6 +1,6 @@
 ## Resources and Datasets to get started:
 
-[Getting Started](https://github.com/OU-Weather-and-Climate-Club/GGR-Data-Visualisation-Challenge/wiki/Getting-Started:-A-Roadmap)
+👉 [Getting Started](https://github.com/OU-Weather-and-Climate-Club/GGR-Data-Visualisation-Challenge/wiki/Getting-Started:-A-Roadmap)
 
 1. [Protect and restore peatlands](https://github.com/OU-Weather-and-Climate-Club/GGR-Data-Visualisation-Challenge/wiki/protect%E2%80%90restore%E2%80%90peatlands)
 2. [Use machines to capture CO₂ from the air](https://github.com/OU-Weather-and-Climate-Club/GGR-Data-Visualisation-Challenge/wiki/CO%E2%82%82%E2%80%90air%E2%80%90capture)
