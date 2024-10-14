@@ -32,3 +32,10 @@ A 2024 scientific report funded by WWF, The Wildlife Trusts and RSPB 👉 https:
 *MOSAIC, the **Modern Ocean Sediment Archive and Inventory of Carbon**, is a curated and harmonized database of marine sediment data, centered in carbon (organic and inorganic carbon), its isotopic composition (δ13C and Δ14C), organic matter compounds (e.g., total nitrogen, lignin phenols, fatty acids, and alkanes), and sedimentological properties (e.g., grain size fractions and mineral surface area).*
 
 *We aim to bring together sedimentological and biogeochemical data of marine sediment in one unique database, which will facilitate our understanding of the role of marine environments in the global carbon cycle.*
+
+***
+**Scrollytelling storymaps**
+
+- Wilder Humber: Pioneering Seagrass Restoration in the Humber Estuary
+
+[https://storymaps.arcgis.com/stories/f69c396076db426b9e1882a99bfeb0f7](https://storymaps.arcgis.com/stories/f69c396076db426b9e1882a99bfeb0f7)
