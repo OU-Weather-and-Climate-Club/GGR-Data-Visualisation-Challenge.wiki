@@ -32,7 +32,7 @@ Don't rush this step, exploring the topics will be a year long project supported
 
 - Write the code or use the tool to create your visualization. 
 
-Here is an [example](https://github.com/OU-Weather-and-Climate-Club/GGR-Data-Visualisation-Challenge/blob/main/getting-started-samp.py) using Python and Plotly to create a bar chart of carbon sequestration rates of different tree species (sample code is included separately in the samp.py format)
+Here is a simple [example](https://github.com/OU-Weather-and-Climate-Club/GGR-Data-Visualisation-Challenge/blob/main/getting-started-samp.py) using Python and Plotly to create a bar chart of carbon sequestration rates of different tree species (sample code is included separately in the samp.py format)
 
 # Part 2: Reflecting on Storytelling Techniques
 
