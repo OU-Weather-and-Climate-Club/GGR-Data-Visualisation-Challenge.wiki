@@ -1,12 +1,18 @@
 # Part 1: Creating a Data Visualization
 
-#### 1. **Choose a GGR Area**
+#### 1. **Choose a Greenhouse Gas Removal Research Area**
 
-  You can choose from one of the 9 ways to remove CO₂ from the air. There is a wiki page on each topic to help you make your choice.
-- For this example, we will choose topic 4, *Create and manage woodlands*.
+There is a wiki page on 9 areas to explore and help you choose one that clicks with you. 
+
+Once you've chosen your topic, look to see if there are any associated projects in your local area that you could reach out to for additional information and support. Connecting the big ideas to real places and people could make your visualisation more powerful and give you the opportunity to connect to interesting work happening close to you.
+
+Don't rush this step, exploring the topics will be a year long project supported by our community in Discord and an opportunity for all of us to learn together 🙂  
+
+- To continue, we will choose Topic 4, *Create and manage woodlands*.
 
 #### 2. **Collect and form relevant datasets**
-- Gather relevant data for your chosen area. For woodlands, you might look for data on forest cover, carbon sequestration rates, deforestation rates, and reforestation efforts.
+
+- Gather relevant data for your chosen area. For woodlands, you might look for data on forest cover, carbon sequestration rates, deforestation rates, and reforestation efforts. We will try and supplement the wiki pages with guides to open-source datasets to help you.
 
 #### 3. **Choose a tool or library for creating your visualization**
 
@@ -52,6 +58,9 @@ Here is an [example](https://github.com/OU-Weather-and-Climate-Club/GGR-Data-Vis
 
 #### 11. **Tell a Story** 
 
-- Structure your visualization and accompanying text to tell a coherent story. Start with an introduction, present the data, and conclude with the implications and potential actions.
+- Structure your visualisation and accompanying text to tell a coherent story. Start with an introduction, present the data, and conclude with the implications and potential actions.
+
+#### 12. **Extend your visualisation into a storymap** 
+
 - You may wish to take your visualisation further by presenting it in a story map and working with others.
 
